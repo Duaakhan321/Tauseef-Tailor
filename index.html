@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tauseef Tailor – Karachi</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header, section, footer {
+      padding: 20px;
+      text-align: center;
+    }
+    .photos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .photos img {
+      width: 250px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    form input, form textarea {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #28a745;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 24px;
+      text-decoration: none;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    footer {
+      background-color: #f1f1f1;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tauseef Tailor</h1>
+  <p>We sew all kinds of ladies' suits</p>
+  <p class="city">📍 Karachi</p>
+</header>
+
+<section class="about">
+  <h2>About Us</h2>
+  <p>
+    Tauseef Tailor is a trusted ladies tailoring shop in Karachi.  
+    We provide excellent work on all kinds of ladies' suits, party wear, and fittings.
+  </p>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>👗 Ladies Suit Stitching</li>
+    <li>✨ Party Wear Dresses</li>
+    <li>👘 Simple and Fancy Suits</li>
+  </ul>
+</section>
+
+<section class="gallery">
+  <h2>Our Gallery</h2>
+  <div class="photos">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsxctF_eLOOGT3V1Rwt4DVAtHZTNkZgJbAPQ&s" alt="Elegant Ladies Suit 1">
+    <img src="https://sareeswala.com/wp-content/uploads/2022/10/Pakistani-Dress-Online-India-Pakistani-Suits-2-1200x1539.jpeg" alt="Elegant Ladies Suit 2">
+    <img src="https://i.pinimg.com/736x/eb/2c/3b/eb2c3b83461dfe6da33c81ac71bb0539.jpg" alt="Elegant Ladies Suit 3">
+    <img src="https://girlsfashionideas.com/wp-content/uploads/2023/07/Kurta-Neck-Design-For-Girls7-1024x1024.jpg.webp" alt="Elegant Ladies Suit 4">
+    <img src="https://i.pinimg.com/videos/thumbnails/originals/39/38/03/393803bf81614be44919504efe9cf8f3.0000000.jpg" alt="Elegant Ladies Suit 5">
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Phone / WhatsApp: <strong>0316-1149587</strong></p>
+  <p>📧 Email: <strong><a href="mailto:tauseefsheikh2811@gmail.com">tauseefsheikh2811@gmail.com</a></strong></p>
+  <p>📍 City: Karachi</p>
+
+  <form onsubmit="sendMsg(); return false;">
+    <input type="text" placeholder="Your Name" required>
+    <input type="text" placeholder="Your Number" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/923161149587" class="whatsapp" target="_blank">💬</a>
+
+<footer>
+  <p>© 2026 Tauseef Tailor – All Rights Reserved</p>
+</footer>
+
+<script>
+function sendMsg() {
+  alert("Thank you! Your message has been sent.");
+}
+</script>
+
+</body>
+</html>
